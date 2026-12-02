@@ -41,5 +41,3 @@ Fora do perfil `local`, configure `JWT_KEY` com um segredo aleatório de pelo me
 ```
 
 Os testes usam H2 em modo de compatibilidade com PostgreSQL e executam as mesmas migrations do Flyway antes de validar o mapeamento JPA.
-# Delivery-Tracker
-# Delivery-Tracker
